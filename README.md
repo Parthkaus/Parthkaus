@@ -1,4 +1,14 @@
 ## Hello there 👋
+I’m Parth 
+
+I’m a student and aspiring software developer, focused on building strong fundamentals and learning through real projects.
+
+• Currently learning programming and problem-solving  
+• Interested in clean code, systems, and logic  
+• Goal: become a skilled and reliable developer over time
+
+Thanks for stopping by 🙂
+
 
 <!--
 **Parthkaus/Parthkaus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
